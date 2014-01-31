@@ -1,4 +1,4 @@
-Given a model
+Given a model class
 
 ```
 @interface MYModel : NSObject
