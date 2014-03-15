@@ -41,12 +41,3 @@ OHMSetAdapter([MYModel class], @{@"favoriteColor": colorFromNumberArray, @"least
 Note that the key for the adapter is the key on the model object, not on the response. And adapters are added for a property, not a type. If the above example had multiple properties that were colors, you would have to set an adapter block for each property. It would be smart to reuse adapter blocks in your code.
 
 The `OHMValueAdapterBlock` type is a block that takes an `id` and returns an `id`. *i.e* `typedef id(^OHMValueAdapterBlock)(id);`
-
-
-## Using it in a project
-
-Use [CocoaPods](http://www.cocoapods.org), add OHMKit to your `PodFile`, and run `$ pod install`
-
-```
-pod 'OHMKit'
-```
