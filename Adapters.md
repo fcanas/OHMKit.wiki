@@ -1,6 +1,6 @@
 You can pass a dictionary of blocks for field requiring special handling. Say a service sends back a dictionary that looks something like this:
 
-```
+```json
 {
     "favorite_color": [
         122,
@@ -17,7 +17,7 @@ You can pass a dictionary of blocks for field requiring special handling. Say a 
 
 and we expect to map it to a model like this
 
-```
+```objc
 @interface MYModel : NSObject
 @property (nonatomic, strong) UIColor *favoriteColor;
 @property (nonatomic, strong) UIColor *leastFavoriteColor;
@@ -26,7 +26,7 @@ and we expect to map it to a model like this
 
 You can adapt the response with an adapter block:
 
-```	
+```objc
 OHMMappable([MYModel class]);
 OHMSetMapping([MYModel class], @"least_favorite_color" : @"leastFavoriteColor", @"favorite_color" : @"favoriteColor")
 OHMValueAdapterBlock colorFromNumberArray = ^(NSArray *numberArray) {
