@@ -1,6 +1,6 @@
 You don't have to do anything special to get recursive mapping of mappable objects. If an object conforming to `<OMMappable>` has a property whose type also conforms to `<OMMappable>`, and the value for that key in the hydration dictionary is itself a dictionary, we'll instantiate a new model object and hydrate it. (If that didn't make sense, just read the next code snippet)
 
-```
+```objc
 @interface MYClass : NSObject
 @property (nonatomic, strong) NSString *name;
 @end
